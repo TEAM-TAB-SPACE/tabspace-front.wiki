@@ -38,5 +38,5 @@ docs: 리드미 파일에 개발자 추가
 
 예시)
 
-`feat/popup` <br>
-`bug/popup_not_open`
+`feat/12` <br>
+`bug/14`
